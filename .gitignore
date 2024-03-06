@@ -18,7 +18,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # env
-.env
 
 # artifacts/cache/data
 artifacts
@@ -33,3 +32,4 @@ bsc-library
 Flatten*
 
 .idea
+config.bat
